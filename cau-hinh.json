@@ -1,0 +1,21 @@
+{
+  "nam_bat_dau": 2025,
+  "nam_ket_thuc": 2050,
+  "ngay_ky_niem_duong_lich": [
+    {
+      "ngay": 28,
+      "thang": 9,
+      "ten": "Kỷ niệm 28/09 (dương lịch)"
+    },
+    {
+      "ngay": 26,
+      "thang": 11,
+      "ten": "Kỷ niệm 26/11 (dương lịch)"
+    },
+    {
+      "ngay": 17,
+      "thang": 12,
+      "ten": "Kỷ niệm 17/12 (dương lịch)"
+    }
+  ]
+}
