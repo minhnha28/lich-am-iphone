@@ -3,15 +3,18 @@
 Lịch đăng ký **iCalendar (.ics)** hỗ trợ Apple Calendar:
 
 - Hiển thị ngày âm Việt Nam cho mỗi ngày từ **01/01/2025 đến 31/12/2050** (UTC+7), bao gồm tháng nhuận.
-- 🌑 **Mùng 1**, 🌕 **Rằm**, 🌙 các ngày âm khác.
-- 🎉 **28/09**, **26/11**, **17/12** là ngày **dương lịch**, lặp lại mỗi năm bằng `RRULE:FREQ=YEARLY`.
+- Ngày thường chỉ ghi số ngày/tháng âm, ví dụ **`2/12 ÂL`**, không có emoji.
+- **🌕 Mùng 1** và **🌕 ngày 15 âm lịch** là hai ngày âm duy nhất có icon mặt trăng.
+- **🎂 Sinh nhật 28/09**, **🎂 Sinh nhật 26/11** theo dương lịch, hằng năm.
+- **❤️ Kỷ niệm tình yêu 17/12** theo dương lịch, hằng năm.
+- Không đặt màu riêng cho từng sự kiện; iPhone vẫn có thể tô màu sự kiện theo màu của lịch đăng ký.
 - Tất cả sự kiện là **cả ngày**, không đánh dấu bận và không cài đặt thông báo.
 
 ## Đường dẫn
 
 - Trang chủ: https://minhnha28.github.io/lich-am-iphone/
 - File đăng ký: https://minhnha28.github.io/lich-am-iphone/lich-am-viet-nam.ics
-- Tệp gốc trên GitHub: https://raw.githubusercontent.com/minhnha28/lich-am-iphone/main/lich-am-viet-nam.ics
+- **Link RAW sử dụng ngay:** https://raw.githubusercontent.com/minhnha28/lich-am-iphone/main/lich-am-viet-nam.ics
 
 **Lưu ý:** GitHub Pages cần được bật tại **Settings → Pages → Deploy from a branch → main / (root)**. Trước khi bật Pages, đường dẫn trang chủ và file .ics qua github.io chưa hoạt động.
 
